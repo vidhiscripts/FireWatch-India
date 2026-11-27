@@ -9,10 +9,12 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@neon/config": "^1.14.8",
+    "@neon/env": "^2.1.11",
     "dotenv": "17.3.1",
     "drizzle-orm": "0.45.2",
     "maplibre-gl": "^6.18.0",
-    "next": "16.4.2",
+    "next": "^16.4.6",
     "pg": "8.20.0",
     "react": "19.2.6",
     "react-dom": "19.2.6",
